@@ -1,0 +1,11 @@
+.ng-invalid{
+    background-color: rgb(17, 205, 17);
+}
+
+.ng-valid{
+    background-color: pink;
+}
+
+/* .ng-touched{
+    background-color: brown;
+} */
